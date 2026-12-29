@@ -1,0 +1,11 @@
+title: "Paid RN Training Programs: Periop 101, ICU, ER and More, 2027"
+description: "Paid RN training programs, 2027: open jobs that train a licensed nurse for the operating room (Periop 101), ICU, ER, labor and delivery or dialysis, by state. Updated every day."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /RN-Specialty-Training-Programs-2027
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - update.py
