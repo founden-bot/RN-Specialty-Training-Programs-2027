@@ -5,9 +5,9 @@ description: "5 open jobs that train a licensed nurse for Telemetry and progress
 
 # Telemetry and progressive care (PCU) Training Programs for Nurses (2027)
 
-**5 open jobs whose title says the employer trains you. Updated Dec 29, 2026.**
+**5 open jobs whose title says the employer trains you. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 | Employer | Program or job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

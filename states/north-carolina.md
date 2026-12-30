@@ -5,9 +5,9 @@ description: "3 open jobs in North Carolina that train a licensed nurse for a sp
 
 # Paid Nurse Training Programs in North Carolina (2027)
 
-**3 open jobs in North Carolina whose title says the employer trains you. Updated Dec 29, 2026.**
+**3 open jobs in North Carolina whose title says the employer trains you. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 | Employer | Program or job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

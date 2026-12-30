@@ -1,16 +1,17 @@
 ---
 title: "Paid Nurse Training Programs in Florida (2027)"
-description: "9 open jobs in Florida that train a licensed nurse for a specialty, with the pay each posting states. Updated every day."
+description: "10 open jobs in Florida that train a licensed nurse for a specialty, with the pay each posting states. Updated every day."
 ---
 
 # Paid Nurse Training Programs in Florida (2027)
 
-**9 open jobs in Florida whose title says the employer trains you. Updated Dec 29, 2026.**
+**10 open jobs in Florida whose title says the employer trains you. Updated Dec 30, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 29, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
 
 | Employer | Program or job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
+| AdventHealth | [Registered Nurse RN Mother Baby Training Program Days](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-mother-baby-training-program-days?utm_source=github&utm_medium=rn-training-list) | Orlando, FL | $31.85-$52.76/hr | Dec 29 |
 | Baptist Health Care (Pensacola) | [Registered Nurse - Peri-Op 101 Residency](https://nursingjobs.now/jobs/baptist-health-care-pensacola/registered-nurse-peri-op-101-residency?utm_source=github&utm_medium=rn-training-list) | Pensacola, FL |  | Dec 16 |
 | AdventHealth | [SPCU RN Training Program Nights](https://nursingjobs.now/jobs/adventhealth/spcu-rn-training-program-nights?utm_source=github&utm_medium=rn-training-list) | Kissimmee, FL | $31.85-$52.76/hr | Dec 14 |
 | AdventHealth | [Registered Nurse RN Operating Room Training Program (ORNIP)](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-operating-room-training-program-ornip?utm_source=github&utm_medium=rn-training-list) | Winter Garden, FL | $31.85-$52.76/hr | Dec 9 |
