@@ -1,8 +1,8 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-30",
- "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.",
+ "updated": "2026-12-31",
+ "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.",
  "jobs": [
   {
    "title": "Registered Nurse (RN), Perioperative 101, Full Time, Days - 12 hrs - Fellowship Positon",
@@ -53,18 +53,6 @@
    "url": "https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-trauma-gen-surg-nights?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "Registered Nurse (RN) - Perioperative Training Program - Surgical Services - Vineland",
-   "employer": "Inspira Health",
-   "where": "Vineland, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$46.95–$62.16/hr",
-   "trains_for": "OR nurse",
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/inspira-health/registered-nurse-rn-perioperative-training-program-surgical-services-vineland?utm_source=github&utm_medium=rn-training-list"
-  },
-  {
    "title": "Registered Nurse (RN) -OR/Surgery (Periop 101) Jefferson Highway",
    "employer": "Ochsner Health",
    "where": "New Orleans, LA",
@@ -113,7 +101,7 @@
    "url": "https://nursingjobs.now/jobs/pacs-group/nurse-apprentice?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "Licensed Practical Nurse, Operating Room (Scrub Support) - On-The-Job Training Available - Variable Shifts",
+   "title": "Licensed Practical Nurse, Operating Room (Scrub Support) - On-The-Job Training Available, Variable Shifts",
    "employer": "Mercyhealth",
    "where": "Janesville, WI",
    "states": [
@@ -221,6 +209,18 @@
    "url": "https://nursingjobs.now/jobs/intermountain-health/rn-critical-care-training-program?utm_source=github&utm_medium=rn-training-list"
   },
   {
+   "title": "LVN Pediatric School Nurse (Paid Training) - East Bay, CA",
+   "employer": "Ro Health",
+   "where": "San Ramon, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$35–$37/hr",
+   "trains_for": null,
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/lvn-pediatric-school-nurse-paid-training-east-bay-ca?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
    "title": "Perioperative Nurse Training Program, Operating Room (OR) - Mary & Elizabeth Hospital, March 1st cohort start date - Louisville, KY",
    "employer": "UofL Health",
    "where": "Louisville, KY",
@@ -305,16 +305,16 @@
    "url": "https://nursingjobs.now/jobs/advocate-health/registered-nurse-rn-surgical-services-training-academy-february-2027?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "SPCU RN Training Program Nights",
+   "title": "Registered Nurse Medical ICU and Training Program",
    "employer": "AdventHealth",
-   "where": "Kissimmee, FL",
+   "where": "Daytona Beach, FL",
    "states": [
     "FL"
    ],
    "pay": "$31.85–$52.76/hr",
-   "trains_for": null,
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/adventhealth/spcu-rn-training-program-nights?utm_source=github&utm_medium=rn-training-list"
+   "trains_for": "ICU nurse",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-medical-icu-and-training-program?utm_source=github&utm_medium=rn-training-list"
   },
   {
    "title": "RN Periop 101 Program - Osborn",
@@ -339,18 +339,6 @@
    "trains_for": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/trinity-health/nurse-apprentice-neuro-surgical-trauma-days?utm_source=github&utm_medium=rn-training-list"
-  },
-  {
-   "title": "Registered Nurse (RN) - Emergency Room - Bridgeton - ED Training Program",
-   "employer": "Inspira Health",
-   "where": "Bridgeton, NJ",
-   "states": [
-    "NJ"
-   ],
-   "pay": "$46.95–$62.16/hr",
-   "trains_for": "ER nurse",
-   "posted_on": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/inspira-health/registered-nurse-rn-emergency-room-bridgeton-ed-training-program?utm_source=github&utm_medium=rn-training-list"
   },
   {
    "title": "RN-OR/Surgery Periop 101 Training SMH FT",
@@ -423,6 +411,18 @@
    "url": "https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-training-program-cardiothoracic-pathway?utm_source=github&utm_medium=rn-training-list"
   },
   {
+   "title": "LVN Pediatric School Nurse (Paid Training) - Sacramento",
+   "employer": "Ro Health",
+   "where": "Sacramento, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$30–$33/hr",
+   "trains_for": null,
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/lvn-pediatric-school-nurse-paid-training-sacramento?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
    "title": "Perioperative Nurse Training Program - Operating Room (OR), Jewish Hospital, March 1st, 2027 next cohort start date - Louisville, KY",
    "employer": "UofL Health",
    "where": "Louisville, KY",
@@ -459,16 +459,16 @@
    "url": "https://nursingjobs.now/jobs/bayada/lpn-home-care-1-1-paid-training?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "Registered Nurse RN Operating Room Training Program (ORNIP)",
+   "title": "Registered Nurse and Training Program for Neuro Surgical Medical PCU",
    "employer": "AdventHealth",
-   "where": "Winter Garden, FL",
+   "where": "Daytona Beach, FL",
    "states": [
     "FL"
    ],
    "pay": "$31.85–$52.76/hr",
-   "trains_for": "OR nurse",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-operating-room-training-program-ornip?utm_source=github&utm_medium=rn-training-list"
+   "trains_for": "Tele nurse",
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-and-training-program-for-neuro-surgical-medical-pcu?utm_source=github&utm_medium=rn-training-list"
   },
   {
    "title": "RN Periop 101 Program - Piper Surgery",
@@ -519,6 +519,18 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-med-surg-6-unit-per-diem?utm_source=github&utm_medium=rn-training-list"
   },
   {
+   "title": "RN Pediatric School Nurse (New Grads Welcome - Paid Training)",
+   "employer": "Ro Health",
+   "where": "Walnut Creek, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$41–$45/hr",
+   "trains_for": "School nurse",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
    "title": "Perioperative Nurse Training Program - Operating Room (OR), UofL Hospital, March 1st, 2027 cohort start date - Louisville, KY",
    "employer": "UofL Health",
    "where": "Louisville, KY",
@@ -543,16 +555,16 @@
    "url": "https://nursingjobs.now/jobs/promedica/nurse-apprentice-program-hickman-hospital?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "Registered Nurse High Risk OB Training Program",
+   "title": "Registered Nurse Med Surg Transition to PCU Training Program",
    "employer": "AdventHealth",
-   "where": "Orlando, FL",
+   "where": "Daytona Beach, FL",
    "states": [
     "FL"
    ],
    "pay": "$31.85–$52.76/hr",
-   "trains_for": "L&D nurse",
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-high-risk-ob-training-program?utm_source=github&utm_medium=rn-training-list"
+   "trains_for": null,
+   "posted_on": "2026-12-17",
+   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-med-surg-transition-to-pcu-training-program?utm_source=github&utm_medium=rn-training-list"
   },
   {
    "title": "RN Periop 101 Program - Shea",
@@ -591,28 +603,28 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-program-nap-days?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "Training Program RN ICU Nights",
+   "title": "RN Pediatric School Nurse (New Grads Welcome - Paid Training) St. Louis",
+   "employer": "Ro Health",
+   "where": "St. Louis, MO",
+   "states": [
+    "MO"
+   ],
+   "pay": "$35–$38/hr",
+   "trains_for": "School nurse",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-new-grads-welcome-paid-training-st-louis?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
+   "title": "SPCU RN Training Program Nights",
    "employer": "AdventHealth",
    "where": "Kissimmee, FL",
    "states": [
     "FL"
    ],
    "pay": "$31.85–$52.76/hr",
-   "trains_for": "ICU nurse",
-   "posted_on": "2026-11-30",
-   "url": "https://nursingjobs.now/jobs/adventhealth/training-program-rn-icu-nights?utm_source=github&utm_medium=rn-training-list"
-  },
-  {
-   "title": "RN Periop 101 Program - Deer Valley",
-   "employer": "HonorHealth",
-   "where": "Phoenix, AZ",
-   "states": [
-    "AZ"
-   ],
-   "pay": null,
-   "trains_for": "OR nurse",
-   "posted_on": "2026-12-20",
-   "url": "https://nursingjobs.now/jobs/honorhealth/rn-periop-101-program-deer-valley?utm_source=github&utm_medium=rn-training-list"
+   "trains_for": null,
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/adventhealth/spcu-rn-training-program-nights?utm_source=github&utm_medium=rn-training-list"
   },
   {
    "title": "Medical Assistant Apprentice, Medical Assistant, or LPN - Urgent Care - Duluth, MN",
@@ -639,28 +651,76 @@
    "url": "https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-acute-rehab-per-diem?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "Registered Nurse Med Surg Transition to PCU Training Program",
-   "employer": "AdventHealth",
-   "where": "Daytona Beach, FL",
+   "title": "RN Pediatric School Nurse (Paid Training) - Los Angeles",
+   "employer": "Ro Health",
+   "where": "Culver City, CA",
    "states": [
-    "FL"
+    "CA"
    ],
-   "pay": "$31.85–$52.76/hr",
-   "trains_for": null,
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-med-surg-transition-to-pcu-training-program?utm_source=github&utm_medium=rn-training-list"
+   "pay": "$38–$42/hr",
+   "trains_for": "School nurse",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-paid-training-los-angeles?utm_source=github&utm_medium=rn-training-list"
   },
   {
-   "title": "Registered Nurse and Training Program for Neuro Surgical Medical PCU",
+   "title": "Registered Nurse RN Operating Room Training Program (ORNIP)",
    "employer": "AdventHealth",
-   "where": "Daytona Beach, FL",
+   "where": "Winter Garden, FL",
    "states": [
     "FL"
    ],
    "pay": "$31.85–$52.76/hr",
-   "trains_for": "Tele nurse",
-   "posted_on": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-and-training-program-for-neuro-surgical-medical-pcu?utm_source=github&utm_medium=rn-training-list"
+   "trains_for": "OR nurse",
+   "posted_on": "2026-12-09",
+   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-operating-room-training-program-ornip?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
+   "title": "RN Pediatric School Nurse - Paid Training - Milwaukee",
+   "employer": "Ro Health",
+   "where": "Milwaukee, WI",
+   "states": [
+    "WI"
+   ],
+   "pay": "$39.00–$41.00/hr",
+   "trains_for": "School nurse",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-paid-training-milwaukee?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
+   "title": "Registered Nurse High Risk OB Training Program",
+   "employer": "AdventHealth",
+   "where": "Orlando, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$31.85–$52.76/hr",
+   "trains_for": "L&D nurse",
+   "posted_on": "2026-12-07",
+   "url": "https://nursingjobs.now/jobs/adventhealth/registered-nurse-high-risk-ob-training-program?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
+   "title": "RN Pediatric School Nurse (Paid Training) - South Los Angeles",
+   "employer": "Ro Health",
+   "where": "Huntington Park, CA",
+   "states": [
+    "CA"
+   ],
+   "pay": "$38–$42/hr",
+   "trains_for": "School nurse",
+   "posted_on": "2026-12-14",
+   "url": "https://nursingjobs.now/jobs/ro-health/rn-pediatric-school-nurse-paid-training-south-los-angeles?utm_source=github&utm_medium=rn-training-list"
+  },
+  {
+   "title": "Training Program RN ICU Nights",
+   "employer": "AdventHealth",
+   "where": "Kissimmee, FL",
+   "states": [
+    "FL"
+   ],
+   "pay": "$31.85–$52.76/hr",
+   "trains_for": "ICU nurse",
+   "posted_on": "2026-11-30",
+   "url": "https://nursingjobs.now/jobs/adventhealth/training-program-rn-icu-nights?utm_source=github&utm_medium=rn-training-list"
   },
   {
    "title": "Registered Nurse Medical PCU and Training Program",

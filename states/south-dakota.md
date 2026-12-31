@@ -5,9 +5,9 @@ description: "1 open job in South Dakota that train a licensed nurse for a speci
 
 # Paid Nurse Training Programs in South Dakota (2027)
 
-**1 open job in South Dakota whose title says the employer trains you. Updated Dec 30, 2026.**
+**1 open job in South Dakota whose title says the employer trains you. Updated Dec 31, 2026.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 30, 2026.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Dec 31, 2026.
 
 | Employer | Program or job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
