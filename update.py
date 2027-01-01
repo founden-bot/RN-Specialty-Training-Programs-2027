@@ -97,6 +97,76 @@ def main():
         head = ["---", f"title: {json.dumps(title)}", f"description: {json.dumps(description)}", "---", "", f"# {title}", ""]
         written[path] = "\n".join(head + lines + [""])
 
+    # Experienced-RN fellowships & transition programs (verified full-posting reviews, separate from new-grad residencies).
+    exp_openings = []
+    exp_checked = read
+    exp_source = os.environ.get("SPECIALTY_SOURCE") or f"{SITE}/specialty-training-jobs.json"
+    try:
+        if exp_source.startswith("http"):
+            req2 = urllib.request.Request(exp_source, headers={"User-Agent": "nursingjobsnow-public-list/1.0", "Accept": "application/json"})
+            with urllib.request.urlopen(req2, timeout=60) as r2:
+                exp_doc = json.load(r2)
+        else:
+            with open(exp_source) as f2:
+                exp_doc = json.load(f2)
+        exp_openings = [o for o in exp_doc.get("openings", []) if o.get("track") in ("fellowship", "on_the_job", "confirm")]
+        if exp_doc.get("checked_at"):
+            exp_checked = day(exp_doc["checked_at"], year=True)
+    except Exception:
+        exp_openings = []
+
+    if exp_openings:
+        exp_link = lambda u: f"{u}{'&' if '?' in u else '?'}utm_source=github&utm_medium=rn-specialty-switch"
+        exp_rows = ["| Employer | Fellowship or transition program | Specialty | Prior RN experience | Where | Apply / Checklist |", "|---|---|---|---|---|---|"]
+        for o in exp_openings:
+            action = f"[Before you apply]({exp_link(o['checklist_url'])})" if o.get("checklist_url") else f"[Review & apply]({exp_link(o['url'])})"
+            exp_rows.append(
+                f"| {text(o['employer'])} | [{text(o['title'])}]({exp_link(o['url'])}) | {text(o['specialty'])} | {text(o['prior_experience'])} | {text(o['where'])} | {action} |"
+            )
+        page(
+            "experienced-rn-fellowships.md",
+            "Experienced RN Fellowships and Specialty Transition Programs (2027)",
+            f"{len(exp_openings)} verified paid nursing fellowships and transition programs that explicitly train experienced RNs moving into ICU, ED, OR, L&D, pediatrics or stepdown without prior specialty experience.",
+            [
+                f"**{len(exp_openings)} verified openings reviewed from full employer postings. Checked {exp_checked}.**",
+                "",
+                "Already licensed with bedside or clinic experience and ineligible for a new-grad nurse residency, yet missing the specialty experience standard ads require? Each opening below was reviewed from its complete employer description to confirm whether experienced switchers are accepted and trained into the new unit.",
+                "",
+                f"[Filter by target specialty, state and prior-experience bar on NursingJobs.Now]({exp_link(SITE + '/specialty-training-jobs-for-experienced-nurses')})",
+                "",
+                *exp_rows,
+                "",
+                ask,
+                "",
+                f"[All paid RN training programs](README.md) · [New RN jobs by email, three times a week]({link('/job-alerts?alert=registered-nurse%2Frole')})",
+            ],
+        )
+        written["data/experienced-fellowships.json"] = json.dumps(
+            {
+                "source": "NursingJobs.Now (https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses)",
+                "license": "CC BY 4.0",
+                "checked": exp_checked,
+                "count": len(exp_openings),
+                "openings": [
+                    {
+                        "employer": o["employer"],
+                        "title": o["title"],
+                        "specialty": o["specialty"],
+                        "track": o["track"],
+                        "prior_experience": o["prior_experience"],
+                        "where": o["where"],
+                        "pay": o.get("pay"),
+                        "evidence": o.get("evidence"),
+                        "url": exp_link(o["url"]),
+                        "checklist_url": exp_link(o["checklist_url"]) if o.get("checklist_url") else None,
+                    }
+                    for o in exp_openings
+                ],
+            },
+            indent=1,
+            ensure_ascii=False,
+        ) + "\n"
+
     more = [f"[All training programs for nurses](../README.md) · [New RN jobs by email, three times a week]({link('/job-alerts?alert=registered-nurse%2Frole')})"]
     said = lambda n: f"{n} open job{'' if n == 1 else 's'}"
     for key, some in ranked:
@@ -110,8 +180,14 @@ def main():
               f"[All registered nurse jobs in {name}](https://github.com/{OWNER}/Registered-Nurse-Jobs-2027/blob/main/states/{slug(name)}.md) · " + more[0]])
 
     employers = {j["employer"] for j in jobs}
+    exp_callout = (
+        [f"**Already an experienced nurse switching specialties (ineligible for new-grad residencies)?** See [{len(exp_openings)} verified experienced-RN fellowships and transition programs](experienced-rn-fellowships.md) or [filter by specialty and prior experience on NursingJobs.Now]({SITE}/specialty-training-jobs-for-experienced-nurses?utm_source=github&utm_medium=rn-specialty-switch).", ""]
+        if exp_openings else
+        [f"**Already an experienced nurse switching specialties?** [Compare verified experienced-RN fellowships and transition programs]({SITE}/specialty-training-jobs-for-experienced-nurses?utm_source=github&utm_medium=rn-specialty-switch).", ""]
+    )
     front = [
         f"# {ME['title']}", "", "Open jobs that train a licensed nurse for a new specialty while paying them: operating room programs (Periop 101), critical care, emergency, labor and delivery, dialysis and more.", "",
+        *exp_callout,
         f"**{len(jobs)} open jobs at {len(employers)} employers in {len(states)} states say in their title that they train you. Updated {read}.**", "",
         f"[NursingJobs.Now]({link('/')}) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.", "", f"> {note}", "", ask, "",
         "## By specialty", "", ", ".join(f"[{PROGRAMS[k][0]}](programs/{k}.md) ({len(v)})" for k, v in ranked if k != "other"), "",

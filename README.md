@@ -2,6 +2,8 @@
 
 Open jobs that train a licensed nurse for a new specialty while paying them: operating room programs (Periop 101), critical care, emergency, labor and delivery, dialysis and more.
 
+**Already an experienced nurse switching specialties (ineligible for new-grad residencies)?** See [33 verified experienced-RN fellowships and transition programs](experienced-rn-fellowships.md) or [filter by specialty and prior experience on NursingJobs.Now](https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?utm_source=github&utm_medium=rn-specialty-switch).
+
 **56 open jobs at 25 employers in 21 states say in their title that they train you. Updated Jan 1, 2027.**
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=rn-training-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
