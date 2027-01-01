@@ -6,7 +6,6 @@ https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/programs/or-nu
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/programs/pacu-nurse.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/programs/pediatric-nurse.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/programs/telemetry-nurse.html
-https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/arizona.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/california.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/colorado.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/florida.html
@@ -25,5 +24,6 @@ https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/ohio.ht
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/south-carolina.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/south-dakota.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/texas.html
+https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/utah.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/virginia.html
 https://founden-bot.github.io/RN-Specialty-Training-Programs-2027/states/wisconsin.html
