@@ -1,17 +1,18 @@
 ---
 title: "Paid Nurse Training Programs in Colorado (2027)"
-description: "1 open job in Colorado that train a licensed nurse for a specialty, with the pay each posting states. Updated every day."
+description: "2 open jobs in Colorado that train a licensed nurse for a specialty, with the pay each posting states. Updated every day."
 ---
 
 # Paid Nurse Training Programs in Colorado (2027)
 
-**1 open job in Colorado whose title says the employer trains you. Updated Jan 1, 2027.**
+**2 open jobs in Colorado whose title says the employer trains you. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 | Employer | Program or job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|
 | Intermountain Health | [RN Critical Care Training Program](https://nursingjobs.now/jobs/intermountain-health/rn-critical-care-training-program?utm_source=github&utm_medium=rn-training-list) | Wheat Ridge, CO | $37.45-$57.29/hr | Dec 15 |
+| Intermountain Health | [Registered Nurse Operating Room Training Program Cardiothoracic Pathway](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-training-program-cardiothoracic-pathway?utm_source=github&utm_medium=rn-training-list) | Grand Junction, CO | $37.45-$57.29/hr | Nov 20 |
 
 Ask each employer: how long the training lasts, what you are paid during it, whether you sign to stay for some years and what you owe if you leave early, how much bedside experience it wants first (some want a year or more in another unit, some take new graduates), and which shift you work afterwards.
 

@@ -2,13 +2,13 @@
 
 Open jobs that train a licensed nurse for a new specialty while paying them: operating room programs (Periop 101), critical care, emergency, labor and delivery, dialysis and more.
 
-**Already an experienced nurse switching specialties (ineligible for new-grad residencies)?** See [31 verified experienced-RN fellowships and transition programs](experienced-rn-fellowships.md) or [filter by specialty and prior experience on NursingJobs.Now](https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?utm_source=github&utm_medium=rn-specialty-switch).
+**Already an experienced nurse switching specialties (ineligible for new-grad residencies)?** See [30 verified experienced-RN fellowships and transition programs](experienced-rn-fellowships.md) or [filter by specialty and prior experience on NursingJobs.Now](https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?utm_source=github&utm_medium=rn-specialty-switch).
 
-**56 open jobs at 25 employers in 21 states say in their title that they train you. Updated Jan 1, 2027.**
+**56 open jobs at 25 employers in 21 states say in their title that they train you. Updated Jan 2, 2027.**
 
 [NursingJobs.Now](https://nursingjobs.now/?utm_source=github&utm_medium=rn-training-list) reads the employers' own job sites every night, and this list follows once a day. A job leaves it when the employer takes it down.
 
-> "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+> "Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 Ask each employer: how long the training lasts, what you are paid during it, whether you sign to stay for some years and what you owe if you leave early, how much bedside experience it wants first (some want a year or more in another unit, some take new graduates), and which shift you work afterwards.
 
@@ -18,7 +18,7 @@ Ask each employer: how long the training lasts, what you are paid during it, whe
 
 ## By state
 
-[California](states/california.md) (7), [Colorado](states/colorado.md) (1), [Florida](states/florida.md) (8), [Idaho](states/idaho.md) (3), [Illinois](states/illinois.md) (2), [Kentucky](states/kentucky.md) (3), [Louisiana](states/louisiana.md) (1), [Massachusetts](states/massachusetts.md) (1), [Michigan](states/michigan.md) (2), [Minnesota](states/minnesota.md) (7), [Missouri](states/missouri.md) (1), [Nevada](states/nevada.md) (5), [New Jersey](states/new-jersey.md) (2), [North Carolina](states/north-carolina.md) (2), [Ohio](states/ohio.md) (2), [South Carolina](states/south-carolina.md) (1), [South Dakota](states/south-dakota.md) (1), [Texas](states/texas.md) (1), [Utah](states/utah.md) (1), [Virginia](states/virginia.md) (2), [Wisconsin](states/wisconsin.md) (2)
+[California](states/california.md) (7), [Colorado](states/colorado.md) (2), [Florida](states/florida.md) (8), [Idaho](states/idaho.md) (3), [Illinois](states/illinois.md) (2), [Kentucky](states/kentucky.md) (3), [Louisiana](states/louisiana.md) (1), [Massachusetts](states/massachusetts.md) (1), [Michigan](states/michigan.md) (2), [Minnesota](states/minnesota.md) (7), [Missouri](states/missouri.md) (1), [Nevada](states/nevada.md) (5), [New Jersey](states/new-jersey.md) (2), [North Carolina](states/north-carolina.md) (2), [Ohio](states/ohio.md) (2), [South Carolina](states/south-carolina.md) (1), [South Dakota](states/south-dakota.md) (1), [Texas](states/texas.md) (1), [Utah](states/utah.md) (1), [Virginia](states/virginia.md) (2), [Wisconsin](states/wisconsin.md) (2)
 
 ## Operating room (Periop 101)
 
@@ -34,7 +34,7 @@ Operating room training puts a nurse without OR experience through a course, oft
 | MUSC Health | [Perioperative Training Program for Experienced Registered Nurse - MUSC Florence](https://nursingjobs.now/jobs/musc-health/perioperative-training-program-for-experienced-registered-nurse-musc-florence?utm_source=github&utm_medium=rn-training-list) | Florence, SC |  | Dec 1 |
 | EyeCare Partners | [Registered Nurse, OR Circulator - Full Time - Day shift, no call, no weekends, WE WILL TRAIN - Norfolk, VA](https://nursingjobs.now/jobs/eyecare-partners/registered-nurse-or-circulator-full-time-day-shift-no-call-no-weekends-we-will-train?utm_source=github&utm_medium=rn-training-list) | Norfolk, VA |  | Dec 30 |
 | Fairview Health Services | [Perioperative 101 RN- East Bank](https://nursingjobs.now/jobs/fairview-health-services/perioperative-101-rn-east-bank?utm_source=github&utm_medium=rn-training-list) | Minneapolis, MN | $44.68-$75.66/hr | Dec 17 |
-| Intermountain Health | [Registered Nurse Operating Room Training Program Cardiothoracic Pathway](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-training-program-cardiothoracic-pathway?utm_source=github&utm_medium=rn-training-list) | United States | $37.45-$57.29/hr | Nov 20 |
+| Intermountain Health | [Registered Nurse Operating Room Training Program Cardiothoracic Pathway](https://nursingjobs.now/jobs/intermountain-health/registered-nurse-operating-room-training-program-cardiothoracic-pathway?utm_source=github&utm_medium=rn-training-list) | Grand Junction, CO | $37.45-$57.29/hr | Nov 20 |
 | UofL Health | [Perioperative Nurse Training Program - Operating Room (OR), Jewish Hospital, March 1st, 2027 next cohort start date - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/perioperative-nurse-training-program-operating-room-or-jewish-hospital-march-1st-2027?utm_source=github&utm_medium=rn-training-list) | Louisville, KY |  | Nov 30 |
 | UofL Health | [Perioperative Nurse Training Program - Operating Room (OR), UofL Hospital, March 1st, 2027 cohort start date - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/perioperative-nurse-training-program-operating-room-or-uofl-hospital-march-1st-2027?utm_source=github&utm_medium=rn-training-list) | Louisville, KY |  | Nov 30 |
 | AdventHealth | [Registered Nurse RN Operating Room Training Program (ORNIP)](https://nursingjobs.now/jobs/adventhealth/registered-nurse-rn-operating-room-training-program-ornip?utm_source=github&utm_medium=rn-training-list) | Winter Garden, FL | $31.85-$52.76/hr | Dec 9 |

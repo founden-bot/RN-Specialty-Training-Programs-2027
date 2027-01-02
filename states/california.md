@@ -5,9 +5,9 @@ description: "7 open jobs in California that train a licensed nurse for a specia
 
 # Paid Nurse Training Programs in California (2027)
 
-**7 open jobs in California whose title says the employer trains you. Updated Jan 1, 2027.**
+**7 open jobs in California whose title says the employer trains you. Updated Jan 2, 2027.**
 
-"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.
+"Posted on" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.
 
 | Employer | Program or job | Where | Pay in the posting | Posted on |
 |---|---|---|---|---|

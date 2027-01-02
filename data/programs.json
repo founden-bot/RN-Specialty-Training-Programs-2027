@@ -1,8 +1,8 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
- "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 1, 2027.",
+ "updated": "2027-01-02",
+ "note": "\"Posted on\" is the day the job went up, never a last day to apply. Every job here was open when we last read it, on Jan 2, 2027.",
  "jobs": [
   {
    "title": "Apprentice, Registered Nurse",
@@ -379,8 +379,10 @@
   {
    "title": "Registered Nurse Operating Room Training Program Cardiothoracic Pathway",
    "employer": "Intermountain Health",
-   "where": "United States",
-   "states": [],
+   "where": "Grand Junction, CO",
+   "states": [
+    "CO"
+   ],
    "pay": "$37.45–$57.29/hr",
    "trains_for": "OR nurse",
    "posted_on": "2026-11-20",
