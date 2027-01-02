@@ -2,7 +2,7 @@
  "source": "NursingJobs.Now (https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses)",
  "license": "CC BY 4.0",
  "checked": "Jan 1, 2027",
- "count": 33,
+ "count": 31,
  "openings": [
   {
    "employer": "Geisinger",
@@ -15,18 +15,6 @@
    "evidence": "NICU or special care nursery experience preferred. Will cross train to Continuing Care Nursery (CCN) - training will be provided.",
    "url": "https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?track=on_the_job&specialty=peds&state=PA&license=rn&priorExp=confirm&basis=cross_train&opening=ah4YOFzbn7BDntVyXjejq0&utm_source=github&utm_medium=rn-specialty-switch",
    "checklist_url": "https://nursingjobs.now/before-you-apply/rOj14Oq1zOZdrhKkaXt0dB?utm_source=github&utm_medium=rn-specialty-switch"
-  },
-  {
-   "employer": "Mercy",
-   "title": "6D Stepdown to ICU Pathway",
-   "specialty": "ICU & critical care",
-   "track": "fellowship",
-   "prior_experience": "Active license (no min. stated)",
-   "where": "Springfield, MO",
-   "pay": null,
-   "evidence": "along with select experienced nurses based on their individual experience and professional development needs.",
-   "url": "https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?specialty=icu&state=MO&license=rn&priorExp=any_license&basis=pathway&opening=rfB_CB4nVD6wwWojnIiKUK&utm_source=github&utm_medium=rn-specialty-switch",
-   "checklist_url": "https://nursingjobs.now/before-you-apply/U-6WsZSuY3CULaykbSXqDv?utm_source=github&utm_medium=rn-specialty-switch"
   },
   {
    "employer": "Mercy",
@@ -386,18 +374,6 @@
    "pay": "$35.29–$54.71/hr",
    "evidence": "6 months of nursing (RN) experience.",
    "url": "https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?specialty=oncology&state=CO&license=rn&priorExp=six_months_rn&basis=fellowship&opening=gEZvgG_uBlvG6f2iHAR-xO&utm_source=github&utm_medium=rn-specialty-switch",
-   "checklist_url": null
-  },
-  {
-   "employer": "UCHealth",
-   "title": "RN Fellowship Clinical Care Annex",
-   "specialty": "Oncology & acute specialty",
-   "track": "fellowship",
-   "prior_experience": "6+ months RN experience",
-   "where": "Aurora, CO",
-   "pay": "$35.29–$54.71/hr",
-   "evidence": "For those experienced nurses who are new to an Acute Care environment, orientation is tailored for a system's based competency acquisition",
-   "url": "https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?specialty=oncology&state=CO&license=rn&priorExp=six_months_rn&basis=fellowship&opening=mJ5OMRD1YYXKvRwJPBe6YV&utm_source=github&utm_medium=rn-specialty-switch",
    "checklist_url": null
   }
  ]

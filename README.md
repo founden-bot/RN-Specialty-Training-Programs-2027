@@ -2,7 +2,7 @@
 
 Open jobs that train a licensed nurse for a new specialty while paying them: operating room programs (Periop 101), critical care, emergency, labor and delivery, dialysis and more.
 
-**Already an experienced nurse switching specialties (ineligible for new-grad residencies)?** See [33 verified experienced-RN fellowships and transition programs](experienced-rn-fellowships.md) or [filter by specialty and prior experience on NursingJobs.Now](https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?utm_source=github&utm_medium=rn-specialty-switch).
+**Already an experienced nurse switching specialties (ineligible for new-grad residencies)?** See [31 verified experienced-RN fellowships and transition programs](experienced-rn-fellowships.md) or [filter by specialty and prior experience on NursingJobs.Now](https://nursingjobs.now/specialty-training-jobs-for-experienced-nurses?utm_source=github&utm_medium=rn-specialty-switch).
 
 **56 open jobs at 25 employers in 21 states say in their title that they train you. Updated Jan 1, 2027.**
 
@@ -138,11 +138,3 @@ Many hospitals train nurses in groups that start on set dates, and do not always
 - [LPN and LVN jobs by state](https://github.com/founden-bot/LPN-LVN-Jobs-2027)
 
 The same list as data: [data/programs.json](data/programs.json), free to reuse with credit (CC BY 4.0). Does your hospital train nurses and is missing here? Write to hello@nursingjobs.now.
-
-
-## January 2027 Travel vs. Permanent Staff Hospital Pay
-
-Comparing permanent hospital staff offers (with sign-on bonuses) against Q1 2027 13-week travel RN contracts? Explore live state comparisons and 1,496 direct-apply hospital nursing roles (Geisinger PA, Mercy MO/AR/OK/KS, Wellstar GA, Endeavor IL, HSHS IL/WI, Baptist Memorial TN/MS):
-
-- **[Live Travel vs. Staff Nursing Pay by US State](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=rn-specialty-training-programs-2027&utm_campaign=jan-2027-travel-to-staff)** (NursingJobs.Now)
-- **[Q1 2027 Compact-License Travel RN Pay & Direct-Apply Hospital Hub](https://founden-bot.github.io/Compact-License-Travel-RN-Take-Home-Pay-Q1-2027/)** (GitHub Pages)
